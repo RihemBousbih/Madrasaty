@@ -1,0 +1,140 @@
+Structure du dossier
+Le numéro de série du volume est 0C8A-F45C
+C:.
++---.vs
+¦   +---MadrasatyBackend
+¦   ¦   +---config
+¦   ¦   +---CopilotIndices
+¦   ¦   ¦   +---17.14.794.21998
+¦   ¦   +---DesignTimeBuild
+¦   ¦   +---FileContentIndex
+¦   ¦   +---v17
+¦   +---ProjectEvaluation
++---Application
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net8.0
+¦   ¦   +---Release
+¦   ¦       +---net8.0
+¦   +---Common
+¦   ¦   +---Behaviours
+¦   ¦   +---Exceptions
+¦   ¦   +---Extensions
+¦   ¦   +---Interfaces
+¦   ¦   +---Mappings
+¦   ¦   +---Models
+¦   ¦   +---Queries
+¦   ¦   +---Security
+¦   +---obj
+¦       +---Debug
+¦       ¦   +---net7.0
+¦       ¦   +---net8.0
+¦       ¦       +---ref
+¦       ¦       +---refint
+¦       +---Release
+¦           +---net8.0
+¦               +---ref
+¦               +---refint
++---Domain
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net7.0
+¦   ¦   ¦   +---net8.0
+¦   ¦   +---Release
+¦   ¦       +---net7.0
+¦   ¦       +---net8.0
+¦   +---Common
+¦   +---Constants
+¦   +---Entities
+¦   ¦   +---Users
+¦   +---Enums
+¦   +---Exceptions
+¦   +---obj
+¦       +---Debug
+¦       ¦   +---net7.0
+¦       ¦   ¦   +---ref
+¦       ¦   ¦   +---refint
+¦       ¦   +---net8.0
+¦       ¦       +---ref
+¦       ¦       +---refint
+¦       +---Release
+¦           +---net7.0
+¦           ¦   +---ref
+¦           ¦   +---refint
+¦           +---net8.0
+¦               +---ref
+¦               +---refint
++---Infrastructure
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net8.0
+¦   ¦   +---Release
+¦   ¦       +---net8.0
+¦   +---Identity
+¦   ¦   +---Entities
+¦   +---Migrations
+¦   +---obj
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net7.0
+¦   ¦   ¦   +---net8.0
+¦   ¦   ¦       +---ref
+¦   ¦   ¦       +---refint
+¦   ¦   +---Release
+¦   ¦       +---net8.0
+¦   ¦           +---ref
+¦   ¦           +---refint
+¦   +---Persistence
+¦   ¦   +---Configurations
+¦   ¦   +---Seed
+¦   +---Services
+¦   +---UnitOfWork
++---MadrasatyBackend
+    +---bin
+    ¦   +---Debug
+    ¦   ¦   +---net8.0
+    ¦   ¦       +---cs
+    ¦   ¦       +---de
+    ¦   ¦       +---es
+    ¦   ¦       +---fr
+    ¦   ¦       +---it
+    ¦   ¦       +---ja
+    ¦   ¦       +---ko
+    ¦   ¦       +---pl
+    ¦   ¦       +---pt-BR
+    ¦   ¦       +---ru
+    ¦   ¦       +---runtimes
+    ¦   ¦       ¦   +---unix
+    ¦   ¦       ¦   ¦   +---lib
+    ¦   ¦       ¦   ¦       +---net6.0
+    ¦   ¦       ¦   +---win
+    ¦   ¦       ¦   ¦   +---lib
+    ¦   ¦       ¦   ¦       +---net6.0
+    ¦   ¦       ¦   ¦       +---net8.0
+    ¦   ¦       ¦   +---win-arm
+    ¦   ¦       ¦   ¦   +---native
+    ¦   ¦       ¦   +---win-arm64
+    ¦   ¦       ¦   ¦   +---native
+    ¦   ¦       ¦   +---win-x64
+    ¦   ¦       ¦   ¦   +---native
+    ¦   ¦       ¦   +---win-x86
+    ¦   ¦       ¦       +---native
+    ¦   ¦       +---tr
+    ¦   ¦       +---zh-Hans
+    ¦   ¦       +---zh-Hant
+    ¦   +---Release
+    ¦       +---net8.0
+    +---Controllers
+    +---obj
+    ¦   +---Debug
+    ¦   ¦   +---net8.0
+    ¦   ¦       +---ref
+    ¦   ¦       +---refint
+    ¦   ¦       +---staticwebassets
+    ¦   +---Release
+    ¦       +---net8.0
+    ¦           +---ref
+    ¦           +---refint
+    +---Properties
+    +---Services
+    +---wwwroot
+        +---api

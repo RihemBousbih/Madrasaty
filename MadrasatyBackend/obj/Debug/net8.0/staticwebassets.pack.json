@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\PC15\\Desktop\\newMadrasty2\\newMadrasty2\\MadrasatyBackend_new\\MadrasatyBackend\\MadrasatyBackend\\wwwroot\\.gitkeep.txt",
+      "PackagePath": "staticwebassets\\.gitkeep.txt"
+    },
+    {
+      "Id": "C:\\Users\\PC15\\Desktop\\newMadrasty2\\newMadrasty2\\MadrasatyBackend_new\\MadrasatyBackend\\MadrasatyBackend\\wwwroot\\api\\specification.json",
+      "PackagePath": "staticwebassets\\api\\specification.json"
+    },
+    {
+      "Id": "C:\\Users\\PC15\\Desktop\\newMadrasty2\\newMadrasty2\\MadrasatyBackend_new\\MadrasatyBackend\\MadrasatyBackend\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MadrasatyBackend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MadrasatyBackend.props",
+      "PackagePath": "build\\MadrasatyBackend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MadrasatyBackend.props",
+      "PackagePath": "buildMultiTargeting\\MadrasatyBackend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MadrasatyBackend.props",
+      "PackagePath": "buildTransitive\\MadrasatyBackend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

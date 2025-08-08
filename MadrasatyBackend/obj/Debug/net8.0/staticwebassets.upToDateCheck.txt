@@ -1,0 +1,3 @@
+wwwroot\.gitkeep.txt
+wwwroot\api\specification.json
+wwwroot\favicon.ico

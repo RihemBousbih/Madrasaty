@@ -1,0 +1,6 @@
+@MadrasatyBackend_HostAddress = http://localhost:5119
+
+GET {{MadrasatyBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,699 @@
+Structure du dossier
+Le numéro de série du volume est 0C8A-F45C
+C:.
+¦   MadrasatyBackend.sln
+¦   structure.txt
+¦   
++---.vs
+¦   ¦   slnx.sqlite
+¦   ¦   VSWorkspaceState.json
+¦   ¦   
+¦   +---MadrasatyBackend
+¦   ¦   +---config
+¦   ¦   ¦       applicationhost.config
+¦   ¦   ¦       
+¦   ¦   +---CopilotIndices
+¦   ¦   ¦   +---17.14.794.21998
+¦   ¦   ¦           CodeChunks.db
+¦   ¦   ¦           CodeChunks.db-shm
+¦   ¦   ¦           CodeChunks.db-wal
+¦   ¦   ¦           SemanticSymbols.db
+¦   ¦   ¦           SemanticSymbols.db-shm
+¦   ¦   ¦           SemanticSymbols.db-wal
+¦   ¦   ¦           
+¦   ¦   +---DesignTimeBuild
+¦   ¦   ¦       .dtbcache.v2
+¦   ¦   ¦       
+¦   ¦   +---FileContentIndex
+¦   ¦   ¦       dcb92d0e-a254-48aa-9f7d-838ed12e712e.vsidx
+¦   ¦   ¦       
+¦   ¦   +---v17
+¦   ¦           .futdcache.v2
+¦   ¦           .wsuo
+¦   ¦           DocumentLayout.backup.json
+¦   ¦           DocumentLayout.json
+¦   ¦           HierarchyCache.v1.txt
+¦   ¦           
+¦   +---ProjectEvaluation
+¦           madrasatybackend.metadata.v9.bin
+¦           madrasatybackend.projects.v9.bin
+¦           madrasatybackend.strings.v9.bin
+¦           
++---Application
+¦   ¦   Application.csproj
+¦   ¦   ConfigureServices.cs
+¦   ¦   
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net8.0
+¦   ¦   ¦           Domain.dll
+¦   ¦   ¦           Domain.pdb
+¦   ¦   ¦           MadrasatyBackend.Application.deps.json
+¦   ¦   ¦           MadrasatyBackend.Application.dll
+¦   ¦   ¦           MadrasatyBackend.Application.pdb
+¦   ¦   ¦           
+¦   ¦   +---Release
+¦   ¦       +---net8.0
+¦   +---Common
+¦   ¦   +---Behaviours
+¦   ¦   ¦       AuthorizationBehaviour.cs
+¦   ¦   ¦       LoggingBehaviour.cs
+¦   ¦   ¦       PerformanceBehaviour.cs
+¦   ¦   ¦       UnhandledExceptionBehaviour.cs
+¦   ¦   ¦       ValidationBehaviour.cs
+¦   ¦   ¦       
+¦   ¦   +---Exceptions
+¦   ¦   ¦       AlreadyInDbException.cs
+¦   ¦   ¦       ForbiddenAccessException.cs
+¦   ¦   ¦       NotFoundException.cs
+¦   ¦   ¦       ValidationException.cs
+¦   ¦   ¦       
+¦   ¦   +---Extensions
+¦   ¦   ¦       DbFilter.cs
+¦   ¦   ¦       DbFind.cs
+¦   ¦   ¦       DbList.cs
+¦   ¦   ¦       DbPage.cs
+¦   ¦   ¦       VerifyFilterBy.cs
+¦   ¦   ¦       
+¦   ¦   +---Interfaces
+¦   ¦   ¦       IApplicationDbContext.cs
+¦   ¦   ¦       ICurrentUserService.cs
+¦   ¦   ¦       IDateTime.cs
+¦   ¦   ¦       IGenericRepository.cs
+¦   ¦   ¦       IIdentityService.cs
+¦   ¦   ¦       IUnitOfWork.cs
+¦   ¦   ¦       
+¦   ¦   +---Mappings
+¦   ¦   ¦       IMapFrom.cs
+¦   ¦   ¦       ListMapping.cs
+¦   ¦   ¦       MappingExtensions.cs
+¦   ¦   ¦       MappingProfile.cs
+¦   ¦   ¦       
+¦   ¦   +---Models
+¦   ¦   ¦       LookupDto.cs
+¦   ¦   ¦       PaginatedList.cs
+¦   ¦   ¦       Result.cs
+¦   ¦   ¦       
+¦   ¦   +---Queries
+¦   ¦   ¦       DeleteItem.cs
+¦   ¦   ¦       FetchDetails.cs
+¦   ¦   ¦       GetItem.cs
+¦   ¦   ¦       GetItems.cs
+¦   ¦   ¦       
+¦   ¦   +---Security
+¦   ¦           AuthorizeAttribute.cs
+¦   ¦           
+¦   +---obj
+¦       ¦   Application.csproj.nuget.dgspec.json
+¦       ¦   Application.csproj.nuget.g.props
+¦       ¦   Application.csproj.nuget.g.targets
+¦       ¦   project.assets.json
+¦       ¦   project.nuget.cache
+¦       ¦   
+¦       +---Debug
+¦       ¦   +---net7.0
+¦       ¦   ¦       Application.assets.cache
+¦       ¦   ¦       
+¦       ¦   +---net8.0
+¦       ¦       ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+¦       ¦       ¦   Applicat.44B5EDA2.Up2Date
+¦       ¦       ¦   Application.AssemblyInfo.cs
+¦       ¦       ¦   Application.AssemblyInfoInputs.cache
+¦       ¦       ¦   Application.assets.cache
+¦       ¦       ¦   Application.csproj.AssemblyReference.cache
+¦       ¦       ¦   Application.csproj.CoreCompileInputs.cache
+¦       ¦       ¦   Application.csproj.FileListAbsolute.txt
+¦       ¦       ¦   Application.GeneratedMSBuildEditorConfig.editorconfig
+¦       ¦       ¦   Application.GlobalUsings.g.cs
+¦       ¦       ¦   MadrasatyBackend.Application.dll
+¦       ¦       ¦   MadrasatyBackend.Application.pdb
+¦       ¦       ¦   
+¦       ¦       +---ref
+¦       ¦       ¦       MadrasatyBackend.Application.dll
+¦       ¦       ¦       
+¦       ¦       +---refint
+¦       ¦               MadrasatyBackend.Application.dll
+¦       ¦               
+¦       +---Release
+¦           +---net8.0
+¦               ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+¦               ¦   Application.AssemblyInfo.cs
+¦               ¦   Application.AssemblyInfoInputs.cache
+¦               ¦   Application.assets.cache
+¦               ¦   Application.csproj.AssemblyReference.cache
+¦               ¦   Application.GeneratedMSBuildEditorConfig.editorconfig
+¦               ¦   Application.GlobalUsings.g.cs
+¦               ¦   
+¦               +---ref
+¦               +---refint
++---Domain
+¦   ¦   Domain - Backup.csproj
+¦   ¦   Domain.csproj
+¦   ¦   GlobalUsings.cs
+¦   ¦   
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net7.0
+¦   ¦   ¦   +---net8.0
+¦   ¦   ¦           Domain.deps.json
+¦   ¦   ¦           Domain.dll
+¦   ¦   ¦           Domain.pdb
+¦   ¦   ¦           
+¦   ¦   +---Release
+¦   ¦       +---net7.0
+¦   ¦       +---net8.0
+¦   +---Common
+¦   ¦       BaseEntity.cs
+¦   ¦       ValueObject.cs
+¦   ¦       
+¦   +---Constants
+¦   ¦       GlobalConsts.cs
+¦   ¦       SeedConsts.cs
+¦   ¦       ValidationConsts.cs
+¦   ¦       
+¦   +---Entities
+¦   ¦   ¦   Assiduite.cs
+¦   ¦   ¦   Classroom.cs
+¦   ¦   ¦   Course.cs
+¦   ¦   ¦   Discipline.cs
+¦   ¦   ¦   Document.cs
+¦   ¦   ¦   Event.cs
+¦   ¦   ¦   Examen.cs
+¦   ¦   ¦   ExamenNote.cs
+¦   ¦   ¦   MemberState.cs
+¦   ¦   ¦   MemberStatus.cs
+¦   ¦   ¦   Moutoun.cs
+¦   ¦   ¦   PaginatedList.cs
+¦   ¦   ¦   Poem.cs
+¦   ¦   ¦   Presence.cs
+¦   ¦   ¦   Recitation.cs
+¦   ¦   ¦   RecitationError.cs
+¦   ¦   ¦   Role.cs
+¦   ¦   ¦   Rule.cs
+¦   ¦   ¦   School.cs
+¦   ¦   ¦   Seance.cs
+¦   ¦   ¦   Stat.cs
+¦   ¦   ¦   Tasmii.cs
+¦   ¦   ¦   Term.cs
+¦   ¦   ¦   TimePeriode.cs
+¦   ¦   ¦   Vacance.cs
+¦   ¦   ¦   
+¦   ¦   +---Users
+¦   ¦           ApplicationUser.cs
+¦   ¦           Member.cs
+¦   ¦           Parent.cs
+¦   ¦           Personnel.cs
+¦   ¦           Student.cs
+¦   ¦           Teacher.cs
+¦   ¦           
+¦   +---Enums
+¦   ¦       Permission.cs
+¦   ¦       PriorityLevel.cs
+¦   ¦       UserType.cs
+¦   ¦       
+¦   +---Exceptions
+¦   ¦       UnsupportedColourException.cs
+¦   ¦       
+¦   +---obj
+¦       ¦   Domain.csproj.nuget.dgspec.json
+¦       ¦   Domain.csproj.nuget.g.props
+¦       ¦   Domain.csproj.nuget.g.targets
+¦       ¦   project.assets.json
+¦       ¦   project.nuget.cache
+¦       ¦   
+¦       +---Debug
+¦       ¦   +---net7.0
+¦       ¦   ¦   ¦   .NETCoreApp,Version=v7.0.AssemblyAttributes.cs
+¦       ¦   ¦   ¦   Domain - Backup.AssemblyInfo.cs
+¦       ¦   ¦   ¦   Domain - Backup.AssemblyInfoInputs.cache
+¦       ¦   ¦   ¦   Domain - Backup.GeneratedMSBuildEditorConfig.editorconfig
+¦       ¦   ¦   ¦   Domain - Backup.GlobalUsings.g.cs
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---ref
+¦       ¦   ¦   +---refint
+¦       ¦   +---net8.0
+¦       ¦       ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+¦       ¦       ¦   Domain.AssemblyInfo.cs
+¦       ¦       ¦   Domain.AssemblyInfoInputs.cache
+¦       ¦       ¦   Domain.assets.cache
+¦       ¦       ¦   Domain.csproj.AssemblyReference.cache
+¦       ¦       ¦   Domain.csproj.CoreCompileInputs.cache
+¦       ¦       ¦   Domain.csproj.FileListAbsolute.txt
+¦       ¦       ¦   Domain.dll
+¦       ¦       ¦   Domain.GeneratedMSBuildEditorConfig.editorconfig
+¦       ¦       ¦   Domain.GlobalUsings.g.cs
+¦       ¦       ¦   Domain.pdb
+¦       ¦       ¦   
+¦       ¦       +---ref
+¦       ¦       ¦       Domain.dll
+¦       ¦       ¦       
+¦       ¦       +---refint
+¦       ¦               Domain.dll
+¦       ¦               
+¦       +---Release
+¦           +---net7.0
+¦           ¦   ¦   .NETCoreApp,Version=v7.0.AssemblyAttributes.cs
+¦           ¦   ¦   Domain - Backup.AssemblyInfo.cs
+¦           ¦   ¦   Domain - Backup.AssemblyInfoInputs.cache
+¦           ¦   ¦   Domain - Backup.GeneratedMSBuildEditorConfig.editorconfig
+¦           ¦   ¦   Domain - Backup.GlobalUsings.g.cs
+¦           ¦   ¦   
+¦           ¦   +---ref
+¦           ¦   +---refint
+¦           +---net8.0
+¦               ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+¦               ¦   Domain.AssemblyInfo.cs
+¦               ¦   Domain.AssemblyInfoInputs.cache
+¦               ¦   Domain.assets.cache
+¦               ¦   Domain.csproj.AssemblyReference.cache
+¦               ¦   Domain.GeneratedMSBuildEditorConfig.editorconfig
+¦               ¦   Domain.GlobalUsings.g.cs
+¦               ¦   
+¦               +---ref
+¦               +---refint
++---Infrastructure
+¦   ¦   ConfigureServices.cs
+¦   ¦   dotnet
+¦   ¦   Infrastructure.csproj
+¦   ¦   
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net8.0
+¦   ¦   ¦           Domain.dll
+¦   ¦   ¦           Domain.pdb
+¦   ¦   ¦           MadrasatyBackend.Application.dll
+¦   ¦   ¦           MadrasatyBackend.Application.pdb
+¦   ¦   ¦           MadrasatyBackend.Infrastructure.deps.json
+¦   ¦   ¦           MadrasatyBackend.Infrastructure.dll
+¦   ¦   ¦           MadrasatyBackend.Infrastructure.pdb
+¦   ¦   ¦           
+¦   ¦   +---Release
+¦   ¦       +---net8.0
+¦   +---Identity
+¦   ¦   ¦   IdentityResultExtensions.cs
+¦   ¦   ¦   IdentityService.cs
+¦   ¦   ¦   
+¦   ¦   +---Entities
+¦   ¦           ApplicationRole.cs
+¦   ¦           RoleClaim.cs
+¦   ¦           
+¦   +---Migrations
+¦   ¦       20250618151132_firstMigration.cs
+¦   ¦       20250618151132_firstMigration.Designer.cs
+¦   ¦       MadrasatyBackendDbContextModelSnapshot.cs
+¦   ¦       
+¦   +---obj
+¦   ¦   ¦   Infrastructure.csproj.EntityFrameworkCore.targets
+¦   ¦   ¦   Infrastructure.csproj.nuget.dgspec.json
+¦   ¦   ¦   Infrastructure.csproj.nuget.g.props
+¦   ¦   ¦   Infrastructure.csproj.nuget.g.targets
+¦   ¦   ¦   project.assets.json
+¦   ¦   ¦   project.nuget.cache
+¦   ¦   ¦   
+¦   ¦   +---Debug
+¦   ¦   ¦   +---net7.0
+¦   ¦   ¦   ¦       Infrastructure.assets.cache
+¦   ¦   ¦   ¦       Infrastructure.csproj.FileListAbsolute.txt
+¦   ¦   ¦   ¦       
+¦   ¦   ¦   +---net8.0
+¦   ¦   ¦       ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+¦   ¦   ¦       ¦   Infrastr.15EFFBFE.Up2Date
+¦   ¦   ¦       ¦   Infrastructure.AssemblyInfo.cs
+¦   ¦   ¦       ¦   Infrastructure.AssemblyInfoInputs.cache
+¦   ¦   ¦       ¦   Infrastructure.assets.cache
+¦   ¦   ¦       ¦   Infrastructure.csproj.AssemblyReference.cache
+¦   ¦   ¦       ¦   Infrastructure.csproj.CoreCompileInputs.cache
+¦   ¦   ¦       ¦   Infrastructure.csproj.FileListAbsolute.txt
+¦   ¦   ¦       ¦   Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+¦   ¦   ¦       ¦   Infrastructure.GlobalUsings.g.cs
+¦   ¦   ¦       ¦   MadrasatyBackend.Infrastructure.dll
+¦   ¦   ¦       ¦   MadrasatyBackend.Infrastructure.pdb
+¦   ¦   ¦       ¦   
+¦   ¦   ¦       +---ref
+¦   ¦   ¦       ¦       MadrasatyBackend.Infrastructure.dll
+¦   ¦   ¦       ¦       
+¦   ¦   ¦       +---refint
+¦   ¦   ¦               MadrasatyBackend.Infrastructure.dll
+¦   ¦   ¦               
+¦   ¦   +---Release
+¦   ¦       +---net8.0
+¦   ¦           ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+¦   ¦           ¦   Infrastructure.AssemblyInfo.cs
+¦   ¦           ¦   Infrastructure.AssemblyInfoInputs.cache
+¦   ¦           ¦   Infrastructure.assets.cache
+¦   ¦           ¦   Infrastructure.csproj.AssemblyReference.cache
+¦   ¦           ¦   Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+¦   ¦           ¦   Infrastructure.GlobalUsings.g.cs
+¦   ¦           ¦   
+¦   ¦           +---ref
+¦   ¦           +---refint
+¦   +---Persistence
+¦   ¦   ¦   ApplicationDbContext.cs
+¦   ¦   ¦   DbContextExtensions.cs
+¦   ¦   ¦   
+¦   ¦   +---Configurations
+¦   ¦   ¦       AssiduiteConfiguration.cs
+¦   ¦   ¦       ClassroomConfiguration.cs
+¦   ¦   ¦       CourseConfiguration.cs
+¦   ¦   ¦       ExamenNoteConfiguration.cs
+¦   ¦   ¦       MoutounConfiguration.cs
+¦   ¦   ¦       SeanceConfiguration.cs
+¦   ¦   ¦       StudentConfiguration.cs
+¦   ¦   ¦       TeacherConfiguration.cs
+¦   ¦   ¦       TermConfiguration.cs
+¦   ¦   ¦       
+¦   ¦   +---Seed
+¦   ¦           ApplicationDbContextInitialiser.cs
+¦   ¦           DataGenerator.cs
+¦   ¦           DataInitializer.cs
+¦   ¦           
+¦   +---Services
+¦   ¦       DateTimeService.cs
+¦   ¦       
+¦   +---UnitOfWork
+¦           GenericRepository.cs
+¦           UnitOfWork.cs
+¦           
++---MadrasatyBackend
+    ¦   appsettings.Development.json
+    ¦   appsettings.json
+    ¦   appsettings.Production.json
+    ¦   ConfigureServices.cs
+    ¦   MadrasatyBackend.csproj
+    ¦   MadrasatyBackend.csproj.user
+    ¦   MadrasatyBackend.http
+    ¦   Program.cs
+    ¦   
+    +---bin
+    ¦   +---Debug
+    ¦   ¦   +---net8.0
+    ¦   ¦       ¦   appsettings.Development.json
+    ¦   ¦       ¦   appsettings.json
+    ¦   ¦       ¦   appsettings.Production.json
+    ¦   ¦       ¦   AutoMapper.dll
+    ¦   ¦       ¦   AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+    ¦   ¦       ¦   Azure.Core.dll
+    ¦   ¦       ¦   Azure.Identity.dll
+    ¦   ¦       ¦   Domain.dll
+    ¦   ¦       ¦   Domain.pdb
+    ¦   ¦       ¦   Duende.IdentityServer.AspNetIdentity.dll
+    ¦   ¦       ¦   Duende.IdentityServer.dll
+    ¦   ¦       ¦   Duende.IdentityServer.EntityFramework.dll
+    ¦   ¦       ¦   Duende.IdentityServer.EntityFramework.Storage.dll
+    ¦   ¦       ¦   Duende.IdentityServer.Storage.dll
+    ¦   ¦       ¦   FluentValidation.DependencyInjectionExtensions.dll
+    ¦   ¦       ¦   FluentValidation.dll
+    ¦   ¦       ¦   Humanizer.dll
+    ¦   ¦       ¦   IdentityModel.dll
+    ¦   ¦       ¦   MadrasatyBackend.Application.dll
+    ¦   ¦       ¦   MadrasatyBackend.Application.pdb
+    ¦   ¦       ¦   MadrasatyBackend.deps.json
+    ¦   ¦       ¦   MadrasatyBackend.dll
+    ¦   ¦       ¦   MadrasatyBackend.exe
+    ¦   ¦       ¦   MadrasatyBackend.Infrastructure.dll
+    ¦   ¦       ¦   MadrasatyBackend.Infrastructure.pdb
+    ¦   ¦       ¦   MadrasatyBackend.pdb
+    ¦   ¦       ¦   MadrasatyBackend.runtimeconfig.json
+    ¦   ¦       ¦   MadrasatyBackend.staticwebassets.endpoints.json
+    ¦   ¦       ¦   MadrasatyBackend.staticwebassets.runtime.json
+    ¦   ¦       ¦   MathNet.Numerics.dll
+    ¦   ¦       ¦   MediatR.Contracts.dll
+    ¦   ¦       ¦   MediatR.dll
+    ¦   ¦       ¦   MediatR.Extensions.Microsoft.DependencyInjection.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.ApiAuthorization.IdentityServer.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Authentication.JwtBearer.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Cryptography.Internal.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+    ¦   ¦       ¦   Microsoft.AspNetCore.Identity.UI.dll
+    ¦   ¦       ¦   Microsoft.Bcl.AsyncInterfaces.dll
+    ¦   ¦       ¦   Microsoft.CodeAnalysis.CSharp.dll
+    ¦   ¦       ¦   Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+    ¦   ¦       ¦   Microsoft.CodeAnalysis.dll
+    ¦   ¦       ¦   Microsoft.CodeAnalysis.Workspaces.dll
+    ¦   ¦       ¦   Microsoft.Data.SqlClient.dll
+    ¦   ¦       ¦   Microsoft.EntityFrameworkCore.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.EntityFrameworkCore.Design.dll
+    ¦   ¦       ¦   Microsoft.EntityFrameworkCore.dll
+    ¦   ¦       ¦   Microsoft.EntityFrameworkCore.Relational.dll
+    ¦   ¦       ¦   Microsoft.EntityFrameworkCore.SqlServer.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Caching.Memory.dll
+    ¦   ¦       ¦   Microsoft.Extensions.DependencyInjection.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.Extensions.DependencyInjection.dll
+    ¦   ¦       ¦   Microsoft.Extensions.DependencyModel.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Diagnostics.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Diagnostics.HealthChecks.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Hosting.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Identity.Core.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Identity.Stores.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Logging.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Logging.dll
+    ¦   ¦       ¦   Microsoft.Extensions.ObjectPool.dll
+    ¦   ¦       ¦   Microsoft.Extensions.Options.dll
+    ¦   ¦       ¦   Microsoft.Extensions.WebEncoders.dll
+    ¦   ¦       ¦   Microsoft.Identity.Client.dll
+    ¦   ¦       ¦   Microsoft.Identity.Client.Extensions.Msal.dll
+    ¦   ¦       ¦   Microsoft.IdentityModel.Abstractions.dll
+    ¦   ¦       ¦   Microsoft.IdentityModel.JsonWebTokens.dll
+    ¦   ¦       ¦   Microsoft.IdentityModel.Logging.dll
+    ¦   ¦       ¦   Microsoft.IdentityModel.Protocols.dll
+    ¦   ¦       ¦   Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+    ¦   ¦       ¦   Microsoft.IdentityModel.Tokens.dll
+    ¦   ¦       ¦   Microsoft.SqlServer.Server.dll
+    ¦   ¦       ¦   Microsoft.Win32.SystemEvents.dll
+    ¦   ¦       ¦   Mono.TextTemplating.dll
+    ¦   ¦       ¦   Namotion.Reflection.dll
+    ¦   ¦       ¦   Newtonsoft.Json.dll
+    ¦   ¦       ¦   NJsonSchema.Annotations.dll
+    ¦   ¦       ¦   NJsonSchema.dll
+    ¦   ¦       ¦   NJsonSchema.NewtonsoftJson.dll
+    ¦   ¦       ¦   NJsonSchema.Yaml.dll
+    ¦   ¦       ¦   NSwag.Annotations.dll
+    ¦   ¦       ¦   NSwag.AspNetCore.dll
+    ¦   ¦       ¦   NSwag.Core.dll
+    ¦   ¦       ¦   NSwag.Core.Yaml.dll
+    ¦   ¦       ¦   NSwag.Generation.AspNetCore.dll
+    ¦   ¦       ¦   NSwag.Generation.dll
+    ¦   ¦       ¦   System.ClientModel.dll
+    ¦   ¦       ¦   System.CodeDom.dll
+    ¦   ¦       ¦   System.Composition.AttributedModel.dll
+    ¦   ¦       ¦   System.Composition.Convention.dll
+    ¦   ¦       ¦   System.Composition.Hosting.dll
+    ¦   ¦       ¦   System.Composition.Runtime.dll
+    ¦   ¦       ¦   System.Composition.TypedParts.dll
+    ¦   ¦       ¦   System.Configuration.ConfigurationManager.dll
+    ¦   ¦       ¦   System.Drawing.Common.dll
+    ¦   ¦       ¦   System.Formats.Asn1.dll
+    ¦   ¦       ¦   System.IdentityModel.Tokens.Jwt.dll
+    ¦   ¦       ¦   System.Memory.Data.dll
+    ¦   ¦       ¦   System.Runtime.Caching.dll
+    ¦   ¦       ¦   System.Security.Cryptography.Pkcs.dll
+    ¦   ¦       ¦   System.Security.Cryptography.ProtectedData.dll
+    ¦   ¦       ¦   System.Security.Cryptography.Xml.dll
+    ¦   ¦       ¦   System.Security.Permissions.dll
+    ¦   ¦       ¦   System.Windows.Extensions.dll
+    ¦   ¦       ¦   YamlDotNet.dll
+    ¦   ¦       ¦   
+    ¦   ¦       +---cs
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---de
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---es
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---fr
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---it
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---ja
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---ko
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---pl
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---pt-BR
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---ru
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---runtimes
+    ¦   ¦       ¦   +---unix
+    ¦   ¦       ¦   ¦   +---lib
+    ¦   ¦       ¦   ¦       +---net6.0
+    ¦   ¦       ¦   ¦               Microsoft.Data.SqlClient.dll
+    ¦   ¦       ¦   ¦               System.Drawing.Common.dll
+    ¦   ¦       ¦   ¦               
+    ¦   ¦       ¦   +---win
+    ¦   ¦       ¦   ¦   +---lib
+    ¦   ¦       ¦   ¦       +---net6.0
+    ¦   ¦       ¦   ¦       ¦       Microsoft.Data.SqlClient.dll
+    ¦   ¦       ¦   ¦       ¦       Microsoft.Win32.SystemEvents.dll
+    ¦   ¦       ¦   ¦       ¦       System.Drawing.Common.dll
+    ¦   ¦       ¦   ¦       ¦       System.Runtime.Caching.dll
+    ¦   ¦       ¦   ¦       ¦       System.Security.Cryptography.ProtectedData.dll
+    ¦   ¦       ¦   ¦       ¦       System.Windows.Extensions.dll
+    ¦   ¦       ¦   ¦       ¦       
+    ¦   ¦       ¦   ¦       +---net8.0
+    ¦   ¦       ¦   ¦               System.Security.Cryptography.Pkcs.dll
+    ¦   ¦       ¦   ¦               
+    ¦   ¦       ¦   +---win-arm
+    ¦   ¦       ¦   ¦   +---native
+    ¦   ¦       ¦   ¦           Microsoft.Data.SqlClient.SNI.dll
+    ¦   ¦       ¦   ¦           
+    ¦   ¦       ¦   +---win-arm64
+    ¦   ¦       ¦   ¦   +---native
+    ¦   ¦       ¦   ¦           Microsoft.Data.SqlClient.SNI.dll
+    ¦   ¦       ¦   ¦           
+    ¦   ¦       ¦   +---win-x64
+    ¦   ¦       ¦   ¦   +---native
+    ¦   ¦       ¦   ¦           Microsoft.Data.SqlClient.SNI.dll
+    ¦   ¦       ¦   ¦           
+    ¦   ¦       ¦   +---win-x86
+    ¦   ¦       ¦       +---native
+    ¦   ¦       ¦               Microsoft.Data.SqlClient.SNI.dll
+    ¦   ¦       ¦               
+    ¦   ¦       +---tr
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---zh-Hans
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦       ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---zh-Hant
+    ¦   ¦               Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦   ¦               Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦   ¦               Microsoft.CodeAnalysis.resources.dll
+    ¦   ¦               Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦   ¦               
+    ¦   +---Release
+    ¦       +---net8.0
+    +---Controllers
+    ¦       ApiControllerBase.cs
+    ¦       ClassroomsController.cs
+    ¦       CoursesController.cs
+    ¦       DisciplinesController.cs
+    ¦       EventsController.cs
+    ¦       ExamenNotesController.cs
+    ¦       ExamensController.cs
+    ¦       SchoolsController.cs
+    ¦       TermsController.cs
+    ¦       VacancesController.cs
+    ¦       
+    +---obj
+    ¦   ¦   MadrasatyBackend.csproj.EntityFrameworkCore.targets
+    ¦   ¦   MadrasatyBackend.csproj.nuget.dgspec.json
+    ¦   ¦   MadrasatyBackend.csproj.nuget.g.props
+    ¦   ¦   MadrasatyBackend.csproj.nuget.g.targets
+    ¦   ¦   project.assets.json
+    ¦   ¦   project.nuget.cache
+    ¦   ¦   
+    ¦   +---Debug
+    ¦   ¦   +---net8.0
+    ¦   ¦       ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+    ¦   ¦       ¦   apphost.exe
+    ¦   ¦       ¦   Madrasat.9E93DEEC.Up2Date
+    ¦   ¦       ¦   MadrasatyBackend.AssemblyInfo.cs
+    ¦   ¦       ¦   MadrasatyBackend.AssemblyInfoInputs.cache
+    ¦   ¦       ¦   MadrasatyBackend.assets.cache
+    ¦   ¦       ¦   MadrasatyBackend.csproj.AssemblyReference.cache
+    ¦   ¦       ¦   MadrasatyBackend.csproj.CoreCompileInputs.cache
+    ¦   ¦       ¦   MadrasatyBackend.csproj.FileListAbsolute.txt
+    ¦   ¦       ¦   MadrasatyBackend.dll
+    ¦   ¦       ¦   MadrasatyBackend.GeneratedMSBuildEditorConfig.editorconfig
+    ¦   ¦       ¦   MadrasatyBackend.genruntimeconfig.cache
+    ¦   ¦       ¦   MadrasatyBackend.GlobalUsings.g.cs
+    ¦   ¦       ¦   MadrasatyBackend.MvcApplicationPartsAssemblyInfo.cache
+    ¦   ¦       ¦   MadrasatyBackend.MvcApplicationPartsAssemblyInfo.cs
+    ¦   ¦       ¦   MadrasatyBackend.pdb
+    ¦   ¦       ¦   rjimswa.dswa.cache.json
+    ¦   ¦       ¦   rjsmcshtml.dswa.cache.json
+    ¦   ¦       ¦   rjsmrazor.dswa.cache.json
+    ¦   ¦       ¦   rpswa.dswa.cache.json
+    ¦   ¦       ¦   staticwebassets.build.endpoints.json
+    ¦   ¦       ¦   staticwebassets.build.json
+    ¦   ¦       ¦   staticwebassets.build.json.cache
+    ¦   ¦       ¦   staticwebassets.development.json
+    ¦   ¦       ¦   staticwebassets.pack.json
+    ¦   ¦       ¦   staticwebassets.removed.txt
+    ¦   ¦       ¦   
+    ¦   ¦       +---ref
+    ¦   ¦       ¦       MadrasatyBackend.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---refint
+    ¦   ¦       ¦       MadrasatyBackend.dll
+    ¦   ¦       ¦       
+    ¦   ¦       +---staticwebassets
+    ¦   ¦               msbuild.build.MadrasatyBackend.props
+    ¦   ¦               msbuild.buildMultiTargeting.MadrasatyBackend.props
+    ¦   ¦               msbuild.buildTransitive.MadrasatyBackend.props
+    ¦   ¦               msbuild.MadrasatyBackend.Microsoft.AspNetCore.StaticWebAssets.props
+    ¦   ¦               
+    ¦   +---Release
+    ¦       +---net8.0
+    ¦           ¦   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+    ¦           ¦   MadrasatyBackend.AssemblyInfo.cs
+    ¦           ¦   MadrasatyBackend.AssemblyInfoInputs.cache
+    ¦           ¦   MadrasatyBackend.assets.cache
+    ¦           ¦   MadrasatyBackend.csproj.AssemblyReference.cache
+    ¦           ¦   MadrasatyBackend.GeneratedMSBuildEditorConfig.editorconfig
+    ¦           ¦   MadrasatyBackend.GlobalUsings.g.cs
+    ¦           ¦   
+    ¦           +---ref
+    ¦           +---refint
+    +---Properties
+    ¦       launchSettings.json
+    ¦       
+    +---Services
+    ¦       CurrentUserService.cs
+    ¦       
+    +---wwwroot
+        ¦   favicon.ico
+        ¦   
+        +---api
